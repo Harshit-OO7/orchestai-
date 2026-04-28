@@ -1,0 +1,60 @@
+name: orchestai
+description: Smart Supply Chain Predictive Orchestration — Google Solution Challenge 2026
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.0
+  cloud_firestore: ^5.5.0
+  firebase_app_check: ^0.3.1
+  firebase_remote_config: ^5.1.0
+  cloud_functions: ^5.1.0
+  # firebase_ai might be generic, replacing with google_generative_ai
+  google_generative_ai: ^0.4.6
+
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.3.5
+  go_router: ^14.6.0
+  flutter_map: ^8.0.0
+  latlong2: ^0.9.0
+  dio: ^5.7.0
+  fl_chart: ^0.69.0
+  lottie: ^3.1.0
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+  flutter_svg: ^2.0.10
+  cached_network_image: ^3.4.0
+  intl: ^0.19.0
+  json_annotation: ^4.9.0
+  equatable: ^2.0.7
+  freezed_annotation: ^2.4.0
+  logger: ^2.4.0
+  connectivity_plus: ^6.1.0
+  flutter_dotenv: ^5.2.1
+  google_sign_in: ^6.2.2
+  flutter_local_notifications: ^17.2.4
+  google_fonts: ^8.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+  freezed: ^2.5.7
+  riverpod_generator: ^2.4.3
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    - assets/data/
+    - assets/images/
+    - .env
